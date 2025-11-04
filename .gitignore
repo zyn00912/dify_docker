@@ -1,0 +1,42 @@
+# Ignore environment files containing secrets
+.env
+.env.local
+.env.*.local
+.env.*.local
+.env.production
+.env.*
+
+# Ignore Docker volumes and runtime data
+volumes/
+db/
+dist/
+build/
+
+# Ignore database and other large/runtime data
+volumes/db/
+volumes/redis/
+volumes/weaviate/
+volumes/app/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Node / JS
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+logs/
+*.log
